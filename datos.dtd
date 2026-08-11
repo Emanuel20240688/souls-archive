@@ -1,0 +1,13 @@
+<!ELEMENT videojuegos (videojuego+)>
+
+<!ELEMENT videojuego (titulo, anio, desarrollador, plataforma, genero)>
+
+<!ELEMENT titulo (#PCDATA)>
+
+<!ELEMENT anio (#PCDATA)>
+
+<!ELEMENT desarrollador (#PCDATA)>
+
+<!ELEMENT plataforma (#PCDATA)>
+
+<!ELEMENT genero (#PCDATA)>

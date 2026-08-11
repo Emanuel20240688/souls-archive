@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="catalog.xsl"?>
+
+<!DOCTYPE videojuegos SYSTEM "datos.dtd">
+
+<videojuegos>
+
+    <videojuego>
+        <titulo>Demon's Souls</titulo>
+        <anio>2009</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PlayStation 3</plataforma>
+        <genero>Action RPG</genero>
+    </videojuego>
+
+    <videojuego>
+        <titulo>Dark Souls</titulo>
+        <anio>2011</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PC, PlayStation 3, Xbox 360</plataforma>
+        <genero>Action RPG</genero>
+    </videojuego>
+
+    <videojuego>
+        <titulo>Dark Souls II</titulo>
+        <anio>2014</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PC, PlayStation 3, Xbox 360</plataforma>
+        <genero>Action RPG</genero>
+    </videojuego>
+
+    <videojuego>
+        <titulo>Dark Souls III</titulo>
+        <anio>2016</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PC, PlayStation 4, Xbox One</plataforma>
+        <genero>Action RPG</genero>
+    </videojuego>
+
+    <videojuego>
+        <titulo>Bloodborne</titulo>
+        <anio>2015</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PlayStation 4</plataforma>
+        <genero>Action RPG</genero>
+    </videojuego>
+
+    <videojuego>
+        <titulo>Sekiro: Shadows Die Twice</titulo>
+        <anio>2019</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PC, PlayStation 4, Xbox One</plataforma>
+        <genero>Action Adventure</genero>
+    </videojuego>
+
+    <videojuego>
+        <titulo>Elden Ring</titulo>
+        <anio>2022</anio>
+        <desarrollador>FromSoftware</desarrollador>
+        <plataforma>PC, PlayStation 4, PlayStation 5, Xbox One, Xbox Series X/S</plataforma>
+        <genero>Action RPG</genero>
+    </videojuego>
+
+</videojuegos>

@@ -20,18 +20,15 @@
     --transicion: 0.3s ease;
 }
 
-
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
 html{
     scroll-behavior: smooth;
 }
-
 
 body{
     font-family: Arial, Helvetica, sans-serif;
@@ -42,7 +39,6 @@ body{
     line-height: 1.6;
 }
 
-
 a{
     color: var(--color-acento);
 
@@ -52,11 +48,9 @@ a{
         color var(--transicion);
 }
 
-
 a:hover{
     color: var(--color-acento-hover);
 }
-
 
 header{
     background-color:
@@ -65,7 +59,6 @@ header{
     border-bottom:
         1px solid var(--color-borde);
 }
-
 
 nav{
     width: min(
@@ -86,7 +79,6 @@ nav{
     gap: var(--espaciado-medio);
 }
 
-
 nav > a{
     color: var(--color-texto);
 
@@ -94,7 +86,6 @@ nav > a{
 
     font-weight: bold;
 }
-
 
 nav ul{
     list-style: none;
@@ -106,18 +97,15 @@ nav ul{
     gap: var(--espaciado-grande);
 }
 
-
 nav a{
     transition:
         color var(--transicion);
 }
 
-
 nav a:hover,
 nav a[aria-current="page"]{
     color: var(--color-acento-hover);
 }
-
 
 main{
     width: min(
@@ -128,13 +116,11 @@ main{
     margin: 0 auto;
 }
 
-
 main section{
     padding:
         var(--espaciado-seccion)
         0;
 }
-
 
 h1,
 h2{
@@ -145,18 +131,15 @@ h2{
         var(--color-acento);
 }
 
-
 h1{
     font-size:
         clamp(2.5rem, 7vw, 5rem);
 }
 
-
 h2{
     font-size:
         clamp(1.8rem, 4vw, 3rem);
 }
-
 
 p{
     max-width: 700px;
@@ -167,7 +150,6 @@ p{
     color:
         var(--color-texto-secundario);
 }
-
 
 main a{
     display: inline-block;
@@ -187,7 +169,6 @@ main a{
         transform var(--transicion);
 }
 
-
 main a:hover {
     background-color:
         var(--color-acento);
@@ -198,7 +179,6 @@ main a:hover {
     transform:
         translateY(-2px);
 }
-
 
 footer{
     padding:
@@ -212,7 +192,6 @@ footer{
 
     text-align: center;
 }
-
 
 footer p{
     max-width: none;
@@ -228,7 +207,6 @@ footer p{
     }
 
 }
-
 
 @media (min-width: 601px) and (max-width: 900px){
 
@@ -247,7 +225,6 @@ footer p{
     }
 
 }
-
 
 @media (max-width: 600px){
 
@@ -284,4 +261,59 @@ footer p{
         font-size: 2.5rem;
     }
 
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin-top: var(--espaciado-medio);
+
+    background-color: var(--color-superficie);
+
+    color: var(--color-texto);
+}
+
+caption {
+    padding: var(--espaciado-medio);
+
+    color: var(--color-texto);
+
+    font-size: 1.1rem;
+
+    font-weight: bold;
+}
+
+th,
+td {
+    padding: var(--espaciado-medio);
+
+    border: 1px solid var(--color-borde);
+
+    text-align: left;
+}
+
+th {
+    background-color: var(--color-fondo-secundario);
+
+    color: var(--color-acento);
+}
+
+td {
+    color: var(--color-texto);
+}
+
+iframe {
+    display: block;
+
+    width: 100%;
+
+    min-height: 700px;
+
+    border: none;
+}
+
+main section.catalogo {
+    padding-top: 0;
 }
